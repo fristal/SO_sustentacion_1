@@ -4,14 +4,13 @@
 
 static int simple_init(void)
 {
-       printk(KERN_INFO "Parte 1 ::: Modulo cargado\n");
-
+       printk(KERN_INFO "\nParte 1 ::: === Modulo cargado ===\n");
        return 0;
 }
 
 
 static void simple_exit(void) {
-	printk(KERN_INFO "Parte 1 ::: Modul removido\n");
+	printk(KERN_INFO "\nParte 1 ::: === Modul removido ===\n");
 }
 
 
@@ -20,4 +19,4 @@ module_exit( simple_exit );
 
 MODULE_LICENSE("GPL");
 MODULE_DESCRIPTION("Modulo simple - sustentacion 1 - parte 1");
-MODULE_AUTHOR("Saul - Luis");
+MODULE_AUTHOR("Saul - Juan - Luis");
